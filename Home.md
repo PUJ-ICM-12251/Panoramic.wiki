@@ -1,1 +1,1 @@
-Welcome to the Panoramic wiki!
+Aquí encontrará las páginas biográficas de cada uno de los integrantes del grupo Panoramic
