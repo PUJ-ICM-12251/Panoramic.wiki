@@ -1,4 +1,4 @@
-En esta sección, podrás encontrar toda la información de los integrantes del grupo Panoramic 
+En esta sección, podrás encontrar información personal y todo acerca de los integrantes del grupo Panoramic 
 
 ## Integrantes
 ### Martin Chen 
