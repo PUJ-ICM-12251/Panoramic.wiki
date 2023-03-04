@@ -11,5 +11,8 @@ Soy de Colombia.
 Estudio la carrera "Ingeniería de Sistemas" de la Universidad Javeriana.
 Soy fan del rock.
 
+![Posteo biografía autor de libro](https://user-images.githubusercontent.com/105558468/222915081-9bb02802-e4ef-4025-a07f-7666c6cae7c6.png)
+
+
 
 
